@@ -10,4 +10,8 @@ public interface ShadowAddon {
     AddonInfo getInfo();
 
     void onInitialize(AddonContext context);
+
+    default void onServerStarted(AddonContext context) {}
+
+    default void onServerStopped(AddonContext context) {}
 }
