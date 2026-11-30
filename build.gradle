@@ -49,6 +49,7 @@ jar {
 publishing {
 	publications {
 		create("mavenJava", MavenPublication) {
+			from components.java
 		}
 	}
 }
