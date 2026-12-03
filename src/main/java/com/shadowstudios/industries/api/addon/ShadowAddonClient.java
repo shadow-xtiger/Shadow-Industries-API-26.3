@@ -5,7 +5,7 @@ package com.shadowstudios.industries.api.addon;
  */
 public interface ShadowAddonClient {
 
-    String ENTRYPOINT = "shadow_industries_client";
+    String ENTRYPOINT_KEY = "shadow_industries_client";
 
     void onInitializeClient(AddonContext context);
 }
